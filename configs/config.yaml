@@ -1,0 +1,10 @@
+current_season: "2026-27"
+history: ["2022-23", "2023-24", "2024-25", "2025-26"]
+dev_seasons: ["2023-24"]
+test_seasons: ["2024-25", "2025-26"]
+model: {xi: 0.001, prior_sd: 0.35}
+production_model: A        # change only if evaluation supports B or C
+horizon_days: 8
+simulations: 10000
+seed: 42
+points_deductions: {}      # e.g. {Everton: 6}

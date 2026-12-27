@@ -1,0 +1,471 @@
+player,team,position,exp_minutes,rate
+Julio Soler Barreto,Bournemouth,DEF,1.2,0.10695085976200004
+Rio Ngumoha,Liverpool,MID,20.6,0.33524139794072194
+David Brooks,Bournemouth,MID,9.0,0.47188595589596916
+Joe Gomez,Liverpool,DEF,2.8,0.11293565709206414
+Federico Chiesa,Liverpool,MID,0.4,0.3422902018597136
+Florian Wirtz,Liverpool,MID,77.8,0.3809263400057325
+Antoine Semenyo,Man City,MID,20.6,0.3290734461380119
+Dango Ouattara,Brentford,MID,52.2,0.40952948476033696
+Bafodé Diakité,Bournemouth,DEF,3.4,0.05624150087171484
+Dominik Szoboszlai,Liverpool,MID,26.2,0.3691983852975531
+Đorđe Petrović,Bournemouth,GK,90.0,0.00046508505273305486
+Junior Kroupi,Bournemouth,MID,9.4,0.451611933003579
+Trey Nyoni,Liverpool,MID,37.0,0.2560968948605632
+James Hill,Bournemouth,DEF,90.0,0.10858962411545198
+Marcus Tavernier,Bournemouth,MID,83.2,0.480381673935308
+Ben Gannon-Doak,Bournemouth,MID,14.6,0.30407397357239657
+Francisco Evanilson de Lima Barbosa,Bournemouth,FWD,82.6,0.5001863986327582
+Virgil van Dijk,Liverpool,DEF,90.0,0.1269113098622532
+Jeremie Frimpong,Liverpool,DEF,4.2,0.13730732346350136
+Andrew Robertson,Spurs,DEF,59.6,0.19273821902800128
+Cody Gakpo,Liverpool,MID,46.2,0.3792324076196625
+Ryan Gravenberch,Liverpool,MID,30.2,0.15884001198721576
+Tyler Adams,Bournemouth,MID,89.6,0.11408177856687639
+Lewis Cook,Bournemouth,MID,39.4,0.16398281223315425
+Justin Kluivert,Bournemouth,MID,44.8,0.3195601174087002
+Adam Smith,Bournemouth,DEF,82.6,0.09062504979153432
+Alexis Mac Allister,Liverpool,MID,90.0,0.23070517802750845
+Adrien Truffert,Bournemouth,DEF,88.6,0.13320716917444425
+Milos Kerkez,Liverpool,DEF,87.4,0.08399764804302658
+Marcos Senesi Barón,Spurs,DEF,17.6,0.1332412886252249
+Ryan Christie,Bournemouth,MID,62.0,0.28684897137131554
+Alisson Becker,Liverpool,GK,90.0,0.0013252823520506834
+Sandro Tonali,Spurs,MID,90.0,0.19870164264417092
+Ian Maatsen,Aston Villa,DEF,54.0,0.15320030403241508
+Lewis Miley,Newcastle,MID,35.4,0.18830631504116263
+Tyrone Mings,Aston Villa,DEF,36.0,0.09912309835824412
+Boubacar Kamara,Aston Villa,MID,87.6,0.12437963497692336
+Matty Cash,Aston Villa,DEF,72.0,0.0993305479212011
+Anthony Elanga,Newcastle,MID,18.6,0.2757618574931585
+Joe Willock,Newcastle,MID,56.2,0.25620579444739017
+Jacob Ramsey,Newcastle,MID,5.6,0.2188290362745664
+Pau Torres,Aston Villa,DEF,56.6,0.10431281442993652
+Youri Tielemans,Man Utd,MID,50.2,0.257445765572424
+Dan Burn,Newcastle,DEF,54.4,0.08771931609441076
+Morgan Rogers,Chelsea,MID,88.6,0.3561157253648913
+Jacob Murphy,Newcastle,MID,50.4,0.26615135833746206
+Alexander Isak,Liverpool,FWD,66.8,0.49745714203923375
+Malick Thiaw,Newcastle,DEF,53.0,0.11967490952115928
+Emiliano Martínez Romero,Chelsea,GK,32.8,0.0023029600319220806
+Joelinton Cássio Apolinário de Lira,Newcastle,MID,55.6,0.19179702254673614
+William Osula,Newcastle,FWD,59.2,0.4579774368895373
+Emiliano Buendía Stati,Aston Villa,MID,36.4,0.28899349998939383
+Bruno Guimarães Rodriguez Moura,Arsenal,MID,52.6,0.3371562277100527
+Lewis Hall,Newcastle,DEF,90.0,0.13981795463513874
+Ezri Konsa Ngoyo,Arsenal,DEF,90.0,0.08082999509933451
+Sven Botman,Newcastle,DEF,36.0,0.10786606878451667
+Harvey Barnes,Newcastle,MID,87.2,0.34395788863420784
+John McGinn,Aston Villa,MID,71.2,0.38450625511999764
+Ross Barkley,Aston Villa,MID,15.2,0.26057820063697634
+Fabian Schär,Newcastle,DEF,37.0,0.12421803467668804
+Rodrigo Bentancur,Spurs,MID,7.2,0.1442717081911362
+Dominic Solanke-Mitchell,Spurs,FWD,63.4,0.3797581381394958
+Timothy Castagne,Fulham,DEF,68.4,0.16378646327681715
+Marcus Edwards,Burnley,MID,3.6,0.26355573725959636
+Alex Iwobi,Fulham,MID,82.6,0.3478757054901124
+Bernd Leno,Fulham,GK,90.0,0.0009540760165067375
+Zian Flemming,Ipswich,FWD,22.0,0.48966290656542355
+Mads Hermansen,West Ham,GK,90.0,0.000880367094428753
+Kyle Walker,Burnley,DEF,90.0,0.059650627937679154
+Jean-Clair Todibo,West Ham,DEF,23.2,0.055201370399085535
+Kevin Danso,Sunderland,DEF,21.2,0.0910278067281052
+Ben Davies,Spurs,DEF,4.4,0.16820815344421186
+Trai Hume,Sunderland,DEF,86.8,0.13588421270389336
+Tom Cairney,Fulham,MID,7.2,0.26591296421185207
+Lyle Foster,Burnley,FWD,7.8,0.33703811008320456
+Calvin Bassey,Fulham,DEF,90.0,0.07732090126743273
+Charalampos Kostoulas,Brighton,FWD,74.2,0.4343168498385527
+Sander Berge,Fulham,MID,77.4,0.14510891780383642
+Malick Yalcouyé,Brighton,MID,17.2,0.37828611838771786
+Hannibal Mejbri,Burnley,MID,47.6,0.255494432293493
+Jan Paul van Hecke,Spurs,DEF,90.0,0.18209625131050688
+Antonee Robinson,Fulham,DEF,72.0,0.13483607100486156
+Maxim De Cuyper,Brighton,DEF,79.8,0.3275486946460611
+Lesley Ugochukwu,Burnley,MID,44.4,0.14847647517286083
+Jacob Bruun Larsen,Burnley,MID,3.2,0.2555173185453798
+Georginio Rutter,Brighton,FWD,10.0,0.43298932384677447
+Jaidon Anthony,Brentford,MID,41.2,0.30816291973057247
+Robin Roefs,Sunderland,GK,90.0,0.002896419596949014
+Lewis Dunk,Brighton,DEF,77.8,0.07510598628622607
+Omar Alderete,Sunderland,DEF,37.2,0.07538544279633357
+Rodrigo Muniz Carvalho,Fulham,FWD,11.6,0.4141364802856429
+Maxime Estève,Burnley,DEF,70.2,0.054948612792728654
+Danny Welbeck,Chelsea,FWD,8.2,0.47314182250603687
+Josh King,Fulham,MID,76.2,0.3124799036327907
+Wilson Isidor,Sunderland,FWD,29.2,0.5392706311046195
+Quilindschy Hartman,Burnley,DEF,30.8,0.11208179917400059
+James Maddison,Spurs,MID,26.8,0.25291441358883676
+Max Weiß,Burnley,GK,54.0,0.0013796989112251975
+Kyle Walker-Peters,West Ham,DEF,48.8,0.09472104146659137
+Ferdi Kadıoğlu,Brighton,DEF,37.0,0.12604262419965068
+Martin Dúbravka,Burnley,GK,36.0,0.001270022926324763
+Yankuba Minteh,Brighton,MID,1.6,0.3155423704758631
+Mohammed Kudus,Spurs,MID,82.2,0.2882526156219213
+Lucas Pires Silva,Burnley,DEF,59.0,0.12721160233908457
+Diego Gómez Amarilla,Brighton,MID,88.0,0.28911574543360447
+Jarrod Bowen,West Ham,FWD,89.4,0.3728669494475374
+Mathys Tel,Spurs,MID,44.0,0.29051123230367715
+James Ward-Prowse,Burnley,MID,36.8,0.2136554501236052
+Ashley Barnes,Burnley,FWD,1.0,0.4888663191019886
+Loum Tchaouna,Coventry,MID,0.8,0.2180606542726349
+Jack Hinshelwood,Brighton,MID,18.8,0.48470473610115355
+Saša Lukić,Ipswich,MID,18.0,0.19132224578255133
+Granit Xhaka,Sunderland,MID,72.6,0.20844222175188581
+Emile Smith Rowe,Fulham,MID,0.6,0.24496081975233858
+Bart Verbruggen,Brighton,GK,90.0,0.007605289795424742
+Brennan Johnson,Everton,MID,33.6,0.2494360264615076
+Issa Diop,Ipswich,DEF,90.0,0.07511767655164214
+Carlos Baleba,Man Utd,MID,46.4,0.1576504729261429
+Antonín Kinský,Spurs,GK,90.0,0.00065118106374498
+Dejan Kulusevski,Spurs,MID,8.4,0.2717595250844693
+El Hadji Malick Diouf,Brentford,DEF,29.2,0.10865866814584106
+Olivier Boscagli,Brighton,DEF,69.0,0.10691645923604733
+Armando Broja,Burnley,FWD,4.4,0.35167639313174476
+Josh Laurent,Burnley,MID,33.8,0.14596617798544645
+Archie Gray,Spurs,MID,81.0,0.1786635067334366
+Carl Rushworth,Coventry,GK,90.0,0.002505328735037555
+Harry Wilson,Leeds,MID,36.0,0.2983370375910421
+Konstantinos Mavropanos,West Ham,DEF,90.0,0.11681087324315648
+Crysencio Summerville,West Ham,MID,89.4,0.3306939470885804
+Micky van de Ven,Spurs,DEF,75.2,0.08601345477485692
+Mike Trésor Ndayishimiye,Burnley,MID,0.6,0.26215283365233216
+Enzo Le Fée,Sunderland,MID,85.0,0.43505043650761976
+Aaron Wan-Bissaka,Aston Villa,DEF,24.2,0.061248536508958715
+Luka Vušković,Brighton,DEF,90.0,0.1353615989617784
+Kenny Tete,Fulham,DEF,24.6,0.12743715195271968
+Habib Diarra,Sunderland,MID,8.4,0.28365146413926645
+Noah Sadiki,Sunderland,MID,86.8,0.13974223048459308
+Callum Wilson,Brentford,FWD,8.8,0.547925273622435
+Destiny Udogie,Spurs,DEF,17.2,0.0871162339631889
+Hjalmar Ekdal,Burnley,DEF,36.0,0.05774162009326574
+Axel Tuanzebe,Burnley,DEF,54.0,0.07908266108247723
+Luke O'Nien,Sunderland,DEF,60.2,0.09381607466247352
+Chris Rigg,Sunderland,MID,42.4,0.22701345679306867
+Freddie Potts,West Ham,MID,2.2,0.18014639215299255
+Bashir Humphreys,Burnley,DEF,50.8,0.07722199272419021
+Ryan Sessegnon,Fulham,DEF,23.0,0.18006919116733913
+Lucas Bergvall,Spurs,MID,13.0,0.22344765027923635
+Zeki Amdouni,Burnley,FWD,13.8,0.4548124485825277
+Reinildo Mandava,Sunderland,DEF,86.4,0.05707623341788394
+Chemsdine Talbi,Sunderland,MID,26.2,0.2444806985592482
+Ollie Scarles,West Ham,DEF,0.4,0.09122113992513298
+Yasin Ayari,Brighton,MID,81.6,0.25902826554017183
+Adama Traoré Diarra,West Ham,MID,3.2,0.2955159888714983
+Tomáš Souček,West Ham,MID,84.4,0.2531348967889277
+Pedro Porro Sauceda,Spurs,DEF,26.8,0.1774739285660185
+Mats Wieffer,Brighton,DEF,14.2,0.15566161814198112
+Jérémy Doku,Man City,MID,76.0,0.4148689474643617
+Nico González Iglesias,Newcastle,MID,78.6,0.15908586656751117
+Jørgen Strand Larsen,Crystal Palace,FWD,42.6,0.3530347958915795
+Tom Edozie,Wolves,MID,0.2,0.3154619647843239
+Jean-Ricner Bellegarde,Wolves,MID,6.8,0.19958722793959913
+Santiago Ignacio Bueno,Wolves,DEF,90.0,0.12256207483222492
+Nico O'Reilly,Man City,DEF,39.2,0.3195904334121703
+Pedro Cardoso de Lima,Wolves,DEF,41.8,0.16558215294321657
+Rúben dos Santos Gato Alves Dias,Man City,DEF,90.0,0.0970183048650508
+David Møller Wolfe,Wolves,DEF,40.6,0.09849223679636429
+Erling Haaland,Man City,FWD,87.8,0.7145575295945567
+Phil Foden,Man City,MID,28.8,0.5115923381954631
+Matt Doherty,Wolves,DEF,16.8,0.06676342261056192
+Abdukodir Khusanov,Man City,DEF,56.8,0.11688204464020384
+James Trafford,Leeds,GK,90.0,0.001836759087869417
+Rodrigo Martins Gomes,Wolves,DEF,60.6,0.17375091371920415
+José Malheiro de Sá,Wolves,GK,54.0,0.0016204931348360676
+Sávio Moreira de Oliveira,Spurs,MID,18.0,0.3842042364807067
+Rico Lewis,Man City,DEF,9.0,0.1972258632160786
+Matheus Nunes,Man City,DEF,60.0,0.10149452337532915
+Hwang Hee-chan,Wolves,MID,52.2,0.2607233214150742
+André Trindade da Costa Neto,Wolves,MID,90.0,0.10729451879540539
+Mateo Kovačić,Man City,MID,9.8,0.284391898889004
+James McAtee,Nott'm Forest,MID,83.6,0.2685087354642754
+Oscar Bobb,Fulham,MID,77.2,0.3561650435829163
+Hugo Bueno López,Wolves,DEF,46.6,0.15949751158642764
+João Victor Gomes da Silva,Wolves,MID,71.6,0.15390851382781623
+Yerson Mosquera Valdelamar,Wolves,DEF,72.0,0.13972890966744464
+Toti Gomes,Wolves,DEF,58.8,0.07795313745129256
+Rayan Cherki,Man City,MID,52.0,0.5180312914413209
+Daniel Bentley,Wolves,GK,36.0,0.0013796989112251975
+Joško Gvardiol,Man City,DEF,53.2,0.19315886471399146
+Omar Marmoush,Spurs,FWD,62.8,0.3455114315279309
+Ola Aina,Nott'm Forest,DEF,25.4,0.09218100034092029
+Igor Jesus Maciel da Cruz,Nott'm Forest,FWD,0.6,0.37390376996542796
+Chris Wood,Nott'm Forest,FWD,9.8,0.4693690497750313
+Eberechi Eze,Arsenal,MID,29.0,0.31824985809449674
+Neco Williams,Nott'm Forest,DEF,88.6,0.1733335698416496
+Ethan Pinnock,Coventry,DEF,90.0,0.06812843001030579
+Tosin Adarabioyo,Spurs,DEF,14.0,0.08293339051098009
+Jorrel Hato,Chelsea,DEF,30.8,0.07712880993914484
+Tyrique George,Everton,MID,65.6,0.3066635785421033
+Daichi Kamada,Crystal Palace,MID,87.2,0.23897758226219487
+Aaron Hickey,Brentford,DEF,39.6,0.08253505682300338
+Dean Henderson,Crystal Palace,GK,36.0,0.0018002295136014838
+Matz Sels,Nott'm Forest,GK,90.0,0.0017435342201468224
+Caoimhín Kelleher,Brentford,GK,90.0,0.005397578047676054
+Will Hughes,Crystal Palace,MID,2.2,0.20984795029557318
+Malo Gusto,Chelsea,DEF,6.6,0.16689258340881555
+Liam Delap,Nott'm Forest,FWD,80.2,0.4358028362209571
+Jordan Henderson,Chelsea,MID,71.2,0.18957769055817453
+Josh Acheampong,Chelsea,DEF,72.0,0.07177389338746631
+Wesley Fofana,Chelsea,DEF,36.0,0.07868575820720307
+Daniel Muñoz Mejía,Nott'm Forest,DEF,75.8,0.19957362856365138
+Estêvão Almeida de Oliveira Gonçalves,Chelsea,MID,31.0,0.3837865730568296
+Roméo Lavia,Chelsea,MID,39.8,0.21919494047262025
+Ismaïla Sarr,Crystal Palace,MID,1.4,0.44823971761792203
+Mike Penders,Chelsea,GK,57.0,0.0013550405666255877
+Taiwo Awoniyi,Coventry,FWD,42.0,0.532787487067776
+Moisés Caicedo Corozo,Chelsea,MID,85.4,0.13785073535456124
+Kristoffer Ajer,Brentford,DEF,90.0,0.07661383979777964
+Keane Lewis-Potter,Brentford,MID,73.4,0.2664345652982638
+Nathan Collins,Brentford,DEF,9.0,0.1329452720527332
+Nicolás Domínguez,Nott'm Forest,MID,14.6,0.21223597891954768
+Frank Onyeka,Coventry,MID,13.0,0.20865934990908028
+Levi Samuels Colwill,Chelsea,DEF,81.0,0.07049104181659574
+Murillo Costa dos Santos,Nott'm Forest,DEF,90.0,0.11816889482188965
+Callum Hudson-Odoi,Nott'm Forest,MID,8.8,0.2954393374585024
+Enzo Fernández,Man City,MID,69.8,0.4264487755291928
+Sepp van den Berg,Brentford,DEF,63.6,0.15120151462940154
+Nicolas Jackson,Aston Villa,FWD,87.2,0.5274636718891064
+Jefferson Lerma Solís,Crystal Palace,MID,40.0,0.23932295203290452
+Pedro Lomba Neto,Chelsea,MID,81.2,0.3370402876452515
+Vitaly Janelt,Brentford,MID,72.0,0.18350783567390297
+Ryan Yates,Nott'm Forest,MID,24.6,0.2244723884745018
+Kevin Schade,Brentford,MID,66.0,0.3665395800922576
+João Pedro Junqueira de Jesus,Chelsea,FWD,32.2,0.5730800006331463
+Chris Richards,Crystal Palace,DEF,90.0,0.099000396060194
+Andrey Nascimento dos Santos,Man Utd,MID,49.0,0.2042128047064246
+Tyrick Mitchell,Crystal Palace,DEF,90.0,0.14535382941116648
+Walter Benítez,Crystal Palace,GK,54.0,0.0010520406945567795
+Ibrahim Sangaré,Nott'm Forest,MID,10.2,0.1655656617788535
+Eddie Nketiah,Crystal Palace,FWD,22.4,0.5705493368193755
+Morgan Gibbs-White,Nott'm Forest,MID,72.0,0.4401795738419218
+Marc Guéhi,Man City,DEF,54.0,0.17363961188534296
+Adam Wharton,Crystal Palace,MID,89.4,0.26563421259046316
+Jair Paula da Cunha Filho,Nott'm Forest,DEF,70.8,0.0996125819836507
+Dan Ndoye,Nott'm Forest,MID,60.0,0.3540925091063062
+Cole Palmer,Chelsea,MID,87.2,0.4294029304404356
+Elliot Anderson,Man City,MID,74.6,0.23142487973596343
+Igor Thiago Nascimento Rodrigues,Brentford,FWD,76.4,0.553217264911991
+Nikola Milenković,Nott'm Forest,DEF,54.0,0.0573061163568354
+Maxence Lacroix,Chelsea,DEF,54.0,0.10133850076452322
+Yoane Wissa,Newcastle,FWD,53.2,0.49257736987662687
+Michael Kayode,Brentford,DEF,90.0,0.12527974232461
+Mikkel Damsgaard,Brentford,MID,13.8,0.3344742704888879
+Yehor Yarmoliuk,Brentford,MID,32.6,0.14339527973367316
+Jean-Philippe Mateta,Crystal Palace,FWD,20.4,0.6125814600075127
+Mathias Jensen,Brentford,MID,50.0,0.289243786317538
+Bruno Borges Fernandes,Man Utd,MID,72.0,0.584760867242
+Matheus Santos Carneiro da Cunha,Man Utd,MID,59.2,0.33610579070489477
+Kai Havertz,Arsenal,FWD,58.8,0.4820776325665042
+Jurriën Timber,Arsenal,DEF,46.2,0.17210469975773696
+Diogo Dalot Teixeira,Man Utd,DEF,73.2,0.11925040752902949
+Mikel Merino Zazón,Arsenal,MID,24.2,0.4037889037743338
+Viktor Gyökeres,Arsenal,FWD,30.2,0.5325886399857387
+Amad Diallo,Man Utd,MID,73.2,0.3522340596478704
+Alejandro Garnacho Ferreyra,Aston Villa,MID,0.6,0.3993523497282521
+Martin Ødegaard,Arsenal,MID,89.2,0.39332255165469027
+Christian Nørgaard,Everton,MID,1.0,0.2501552288017646
+Noussair Mazraoui,Man Utd,DEF,27.0,0.08792093969899252
+Myles Lewis-Skelly,Arsenal,MID,31.4,0.17592059869479043
+Patrick Dorgu,Man Utd,MID,4.8,0.3468720943765324
+Ayden Heaven,Man Utd,DEF,26.8,0.07582821409305564
+Harry Maguire,Man Utd,DEF,81.0,0.0914314473723462
+Luke Shaw,Man Utd,DEF,18.0,0.10083439130931078
+Lisandro Martínez,Man Utd,DEF,44.4,0.11322288402901012
+Mason Mount,Man Utd,MID,30.8,0.3224066229191707
+Leny Yoro,Man Utd,DEF,83.6,0.11375078887811862
+Marcus Rashford,Man Utd,MID,0.2,0.29552147706907284
+Kobbie Mainoo,Man Utd,MID,42.4,0.16937536516801507
+Noni Madueke,Arsenal,MID,81.0,0.3584475470204458
+Bukayo Saka,Arsenal,MID,36.0,0.545135974390873
+Benjamin White,Arsenal,DEF,43.4,0.14158853322575918
+Gabriel dos Santos Magalhães,Arsenal,DEF,90.0,0.15492100717792656
+Riccardo Calafiori,Arsenal,DEF,70.2,0.1959594162721576
+David Raya Martín,Arsenal,GK,90.0,0.0015156591948239713
+Bryan Mbeumo,Man Utd,MID,88.4,0.531692646349342
+Declan Rice,Arsenal,MID,82.2,0.2834699675779
+Joshua Zirkzee,Man Utd,FWD,13.8,0.48526150321929473
+Martín Zubimendi Ibáñez,Arsenal,MID,2.2,0.19241685159893318
+Michael Keane,Everton,DEF,19.8,0.10113776598655334
+James Tarkowski,Everton,DEF,90.0,0.09694772445148128
+Tanaka Ao,Leeds,MID,75.6,0.2197487962173848
+Jaka Bijol,Leeds,DEF,18.8,0.08091557823541821
+Dwight McNeil,Crystal Palace,MID,37.4,0.25849883289886816
+Tim Iroegbunam,Hull,MID,58.2,0.16865397332974538
+Harrison Armstrong,Everton,MID,82.6,0.21320768129215548
+Ilia Gruev,Leeds,MID,0.2,0.16804180048789585
+Jarrad Branthwaite,Everton,DEF,69.8,0.08087886171005304
+Lukas Nmecha,Leeds,FWD,26.6,0.5483146229132376
+Carlos Alcaraz Durán,Everton,MID,1.8,0.2851491914215954
+Daniel James,Leeds,MID,12.8,0.26978121534459826
+Jack Grealish,Everton,MID,33.8,0.2737477425449996
+Vitalii Mykolenko,Everton,DEF,68.6,0.09127118730195351
+Kiernan Dewsbury-Hall,Everton,MID,89.0,0.3153501565673993
+Ethan Ampadu,Leeds,MID,90.0,0.1479421546542855
+Pascal Struijk,Brighton,DEF,11.2,0.11864247095076608
+Sean Longstaff,Leeds,MID,25.0,0.31999345664055967
+James Garner,Everton,MID,90.0,0.211140989289383
+Jordan Pickford,Everton,GK,90.0,0.0042636581660880106
+Joe Gelhardt,Hull,MID,24.2,0.4026827365550135
+Gabriel Gudmundsson,Leeds,DEF,75.8,0.11096966120269243
+Thierno Barry,Everton,FWD,86.8,0.6225176556957699
+Brenden Aaronson,Leeds,MID,17.8,0.2279900818992067
+Anton Stach,Leeds,MID,45.8,0.2794009191531113
+Jayden Bogle,Leeds,DEF,89.0,0.2094175969044075
+Iliman Ndiaye,Man City,MID,76.2,0.3241818813197153
+Joe Rodon,Leeds,DEF,0.2,0.07588792769562192
+Jake O'Brien,Everton,DEF,41.8,0.10237174062445767
+Nordi Mukiele,Sunderland,DEF,64.2,0.14249280099731323
+Jackson Tchatchoua,Wolves,DEF,0.8,0.10367009478590186
+Amine Adli,Bournemouth,MID,4.2,0.36336062308554107
+Max Dowman,Arsenal,MID,2.0,0.40367646260446616
+Dominic Calvert-Lewin,Leeds,FWD,88.8,0.505069205667314
+Noah Okafor,Leeds,MID,36.2,0.3294368521121622
+Arnaud Kalimuendo,Nott'm Forest,FWD,9.8,0.43845680830815625
+Ladislav Krejcí,Wolves,DEF,31.0,0.11223706613991909
+Tyler Dibling,Everton,MID,18.8,0.2727306829754087
+James Justin,Leeds,DEF,86.2,0.14982492398343308
+Mateus Gonçalo Espanha Fernandes,West Ham,MID,90.0,0.18838624378354396
+Yéremy Pino Santos,Crystal Palace,MID,75.4,0.37803031580344293
+Piero Hincapié,Arsenal,DEF,7.0,0.10506539617779628
+Tolu Arokodare,Wolves,FWD,30.4,0.4533689542491076
+Jaydee Canvot,Crystal Palace,DEF,72.0,0.08445225848773884
+Kevin Santos Lopes de Macedo,Fulham,MID,2.8,0.2668983496751569
+Victor Lindelöf,Aston Villa,DEF,90.0,0.06871041550902762
+Merlin Röhl,Everton,MID,68.4,0.1562601326849486
+Brian Brobbey,Sunderland,FWD,44.0,0.4755169068458775
+Soungoutou Magassa,West Ham,MID,0.4,0.16431973201857922
+Florentino Ibrain Morris Luís,Ipswich,MID,73.8,0.12610839715540445
+Senne Lammens,Man Utd,GK,90.0,0.0020693716880788144
+Gianluigi Donnarumma,Man City,GK,90.0,0.003386308940000952
+Stephen Mfuni,Coventry,DEF,43.4,0.11386742255784885
+Ryan McAidoo,Man City,MID,4.2,0.29302236054994646
+Mateus Mané,Wolves,FWD,85.2,0.37063307482627605
+George Hemmings,Aston Villa,MID,3.8,0.20324786637565365
+Shea Lacey,Man Utd,MID,7.2,0.2803357411860925
+Mohamadou Kanté,West Ham,MID,5.8,0.264961096871496
+Tymur Tutierov,Sunderland,MID,16.6,0.2421085964719161
+Pascal Groß,Brighton,MID,86.0,0.3932927147348126
+Pablo Felipe Pereira de Jesus,West Ham,FWD,53.0,0.35297894934818685
+Valentín Castellanos,West Ham,FWD,71.8,0.4574239620475913
+Alysson Edward Franco da Rocha dos Santos,Aston Villa,MID,48.4,0.22705854275644544
+Conor Gallagher,Spurs,MID,36.4,0.2624502027788186
+Djiamgone Jocelin Ta Bi,Sunderland,MID,3.4,0.2636886642611066
+Rayan Vitor Simplício Rocha,Bournemouth,MID,88.0,0.3266183124354177
+Jerome Abbey,Wolves,MID,3.2,0.27154885620120756
+Luca Netz,Nott'm Forest,DEF,6.2,0.10210561988108491
+Nilson Angulo,Sunderland,MID,41.6,0.22661094741381066
+Angel Gomes,Wolves,MID,15.6,0.2063580618013996
+Adam Armstrong,Wolves,FWD,82.8,0.36961403736676757
+Axel Disasi,Crystal Palace,DEF,54.0,0.08654888622221577
+Ellis Simms,Coventry,FWD,2.4,0.44706748455776574
+Jack Rudoni,Coventry,MID,86.6,0.38742838768918797
+Tatsuhiro Sakamoto,Coventry,MID,73.4,0.22103180649619947
+Jay Dasilva,Coventry,DEF,90.0,0.1209394770129548
+Gustavo Hamer,Coventry,MID,4.0,0.2963606814692157
+Bobby Thomas,Coventry,DEF,47.8,0.12225357675329322
+Ephron Mason-Clark,Coventry,MID,19.0,0.2688939967402637
+Caleb Yirenkyi,Coventry,MID,76.4,0.15430395872701652
+Matt Grimes,Coventry,MID,54.6,0.1564376539919766
+Brandon Thomas-Asante,Coventry,FWD,53.6,0.31533273363177144
+Milan van Ewijk,Coventry,DEF,90.0,0.0856320434392769
+Christos Tzolis,Arsenal,MID,30.2,0.2596110162073775
+Sidiki Cherif,Coventry,FWD,44.6,0.36615817829589753
+Victor Torp,Coventry,MID,34.8,0.2616457406984756
+Kaine Kesler-Hayden,Coventry,DEF,0.6,0.11503884146054143
+Konstantinos Tzolakis,Hull,GK,90.0,0.0008317749273024881
+Matt Crooks,Hull,MID,35.2,0.17629537262877826
+Regan Slater,Hull,MID,83.4,0.17896315812846525
+Lucas Herrington,Hull,DEF,31.2,0.07627905669820258
+John Egan,Hull,DEF,81.0,0.08025060445663289
+Ryan Giles,Hull,DEF,50.8,0.08761831028764092
+Lucas Gourna-Douath,Hull,MID,18.0,0.19974178171482737
+Mohamed Belloumi,Hull,MID,58.2,0.29018218921551087
+Elliot Stroud,Hull,MID,49.8,0.16706396362308915
+Hidemasa Morita,Hull,MID,12.2,0.23447262174159858
+Oli McBurnie,Hull,FWD,89.0,0.3383345059591496
+Semi Ajayi,Hull,DEF,85.6,0.09240867727091678
+Nobel Mendy,Hull,DEF,54.0,0.10821763718315261
+Lewie Coyle,Hull,DEF,76.0,0.07330309644022036
+Emersonn Correia da Silva,Ipswich,FWD,67.0,0.42059775973532054
+Hayden Hackney,Everton,MID,9.2,0.25135080594820947
+Chuba Akpom,Ipswich,FWD,8.2,0.555324888982204
+Nico Elvedi,Leeds,DEF,71.0,0.1320675883226394
+Abdul Fatawu,Ipswich,MID,37.0,0.28327004218987484
+Thomas Meunier,Sunderland,DEF,27.6,0.14999937215125853
+Tarik Muharemović,Leeds,DEF,90.0,0.09893992607079852
+Christian Walton,Ipswich,GK,90.0,0.0035653893293662864
+Azor Matusiwa,Ipswich,MID,8.8,0.2572523076245818
+Ousmane Diomande,Nott'm Forest,DEF,36.0,0.09410284435554239
+Abdoul Ouattara,Ipswich,DEF,90.0,0.11192634923833246
+Oscar Mingueza,Crystal Palace,DEF,29.0,0.1023625811699363
+Xaver Schlager,Nott'm Forest,MID,76.0,0.17205057533188162
+Jack Clarke,Ipswich,MID,23.0,0.3723909007994017
+Julio Enciso,Ipswich,MID,82.4,0.3832673027458631
+Dara O'Shea,Ipswich,DEF,90.0,0.0804615082034415
+Jaden Philogene,Ipswich,MID,48.6,0.21133592407438553
+Anan Khalaili,Crystal Palace,DEF,60.6,0.18176344419574902
+Leif Davis,Ipswich,DEF,90.0,0.17527609115238724
+Sindre Walle Egeli,Ipswich,FWD,1.8,0.47452628656977036
+Jacob Greaves,Ipswich,DEF,18.0,0.07091781591467582
+Daizen Maeda,Ipswich,MID,50.2,0.24680127240159566
+Jannik Schuster,Brentford,DEF,9.0,0.14616996087035572
+Mamadou Sangaré,Brentford,MID,58.4,0.2210022922756431
+Mateus Fernandes,Spurs,MID,52.8,0.2604592385503542
+Luca Williams-Barnett,Spurs,MID,1.8,0.3547870276525665
+Álvaro Rodríguez,Bournemouth,FWD,9.6,0.5057920537917654
+Michael Svoboda,Brighton,DEF,0.2,0.1145835426157108
+Joao Gomes,Aston Villa,MID,54.6,0.18911370005154876
+João Pedro Loureiro da Costa,Brighton,DEF,57.2,0.16662374659711598
+Matteo Ruggeri,Aston Villa,DEF,9.0,0.09376797032704512
+Zion Suzuki,Aston Villa,GK,90.0,0.0014671228145636157
+Juanlu Sánchez,Bournemouth,DEF,3.6,0.11135169910603689
+Johan Manzambi,Aston Villa,MID,72.6,0.37576306189217146
+Brian Madjo,Aston Villa,FWD,2.4,0.46212210844440504
+António João Pereira de Albuquerque Tavares da Silva,Bournemouth,DEF,90.0,0.14071279990976265
+Kostas Tsimikas,Liverpool,DEF,2.2,0.120090222952472
+Lukás Hornícek,Newcastle,GK,90.0,0.0008317749273024881
+Victor Munoz,Liverpool,MID,39.6,0.2581191762365506
+Ronald Araujo,Liverpool,DEF,75.8,0.15544541849033822
+Jeremy Jacquet,Liverpool,DEF,89.4,0.09834942417991109
+Bazoumana Touré,Newcastle,MID,13.6,0.3219544363989485
+Lewis Koumas,Liverpool,MID,21.6,0.28326564122066755
+Sean Steur,Newcastle,MID,20.8,0.1944927592090604
+Amar Dedic,Newcastle,DEF,59.4,0.09897078658592945
+César Palacios,Fulham,MID,10.0,0.30243692810194817
+Geovany Quenda,Chelsea,MID,16.8,0.2442326286616111
+Valentín Barco,Chelsea,MID,0.6,0.3338264549251224
+Marco Palestra,Chelsea,DEF,35.6,0.10602249322383003
+Emmanuel Emegha,Chelsea,FWD,0.6,0.4708952875451156
+Gonzalo García,Fulham,FWD,78.8,0.4971807320121345
+Shea Charles,Fulham,MID,86.0,0.22156276538701403
+Pep Chavarría,Chelsea,DEF,36.8,0.11419110261229504
+Ayyoub Bouaddi,Man City,MID,30.8,0.23014503900248778
+Mohamed-Ali Cho,Hull,MID,22.8,0.42128357823396945
+Dayann Méthalie,Sunderland,DEF,3.4,0.10051148449162946
+Jules Ahoka,Sunderland,MID,22.2,0.2292840857342791
+Jaouen Hadjam,Brighton,DEF,7.4,0.132200440381255
+Exequiel Palacios,Ipswich,MID,77.4,0.15240726253531672
+Leon Goretzka,Aston Villa,MID,33.6,0.29412668979614953
+Bradley Barcola,Liverpool,MID,82.2,0.3288269045796614
+Matias Fernandez-Pardo,Newcastle,FWD,32.2,0.39015794861068936
+Hugo Larsson,Fulham,MID,13.6,0.2888435307779722
+Juan Angulo,Sunderland,FWD,1.8,0.4647397935902775
+José María Andrés Baixauli,Brighton,MID,68.2,0.22528166063517294
+Melvin Bard,Leeds,DEF,9.0,0.10176253696861016
+Honest Ahanor,Crystal Palace,DEF,14.0,0.08816032179506979
+David Affengruber,Fulham,DEF,90.0,0.08111013851984757
+Darío Osorio,Crystal Palace,MID,14.0,0.3355505171879967
+Malick Fofana,Sunderland,MID,14.2,0.2864260958787838
+Manuel Ángel Morán Ibáñez,Fulham,MID,3.8,0.2698118699142062
+Jean-Mattéo Bahoya,Leeds,MID,2.0,0.2844390186503497
+Quinten Timber,Crystal Palace,MID,38.8,0.21264663728641983
+Allan Andrade Elias,Man City,MID,4.2,0.27851597659885813
+Brooke Norton-Cuffy,Hull,DEF,26.8,0.10035289055588402
+Christos Mouzakitis,Hull,MID,3.0,0.2740683161070166
+Taylor Harwood-Bellis,Aston Villa,DEF,18.0,0.10150480589189864
+Sorba Thomas,Hull,MID,30.4,0.2825475678507718
+Robinio Vaz,Hull,FWD,6.0,0.4322247403350809
+Ibrahim Mbaye,Aston Villa,MID,22.2,0.31748436164925103
+Ainsley Maitland-Niles,Everton,DEF,26.2,0.16152763831492384
+Yann Gboho,Coventry,MID,28.6,0.2615518992107265
